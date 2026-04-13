@@ -68,7 +68,7 @@ function Home2() {
             <ul className="home-about-social-links">
               <li className="social-icons">
                 <a
-                  href="https://github.com/mabdullahjs"
+                  href="https://github.com/HamzaMughal444"
                   target="_blank"
                   rel="noreferrer"
                   className="icon-colour  home-social-icons"
@@ -76,7 +76,7 @@ function Home2() {
                   <AiFillGithub />
                 </a>
               </li>
-              <li className="social-icons">
+              {/* <li className="social-icons">
                 <a
                   href="https://twitter.com/mabdullah2037"
                   target="_blank"
@@ -85,10 +85,10 @@ function Home2() {
                 >
                   <AiOutlineTwitter />
                 </a>
-              </li>
+              </li> */}
               <li className="social-icons">
                 <a
-                  href="https://www.linkedin.com/in/mabdullahjs/"
+                  href="https://www.linkedin.com/in/hamza-mughal-50463a342/"
                   target="_blank"
                   rel="noreferrer"
                   className="icon-colour  home-social-icons"
@@ -98,7 +98,7 @@ function Home2() {
               </li>
               <li className="social-icons">
                 <a
-                  href="https://www.instagram.com/m.abdullah_317/"
+                  href="https://www.instagram.com/hamza_mughal_official11/"
                   target="_blank"
                   rel="noreferrer"
                   className="icon-colour home-social-icons"
@@ -108,7 +108,7 @@ function Home2() {
               </li>
               <li className="social-icons">
                 <a
-                  href="mailto:mabdullah2037@gmail.com"
+                  href="mailto:hamzakhankh416@gmail.com"
                   target="_blank"
                   rel="noreferrer"
                   className="icon-colour home-social-icons"

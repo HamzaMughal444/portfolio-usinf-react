@@ -6,7 +6,7 @@ function Type() {
     <Typewriter
       options={{
         strings: [
-          "Deep Learning Engineer",
+          "Deep Learning ",
           "MERN Stack Developer",
           "Mobile Application Developer",
         ],
